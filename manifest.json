@@ -1,6 +1,6 @@
 {
   "name": "SIKAP FIRDAUS DIGITAL",
-  "short_name": "E-Raport",
+  "short_name": "ABSENSI DIGITAL",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
